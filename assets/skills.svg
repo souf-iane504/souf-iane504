@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-label="Skills map: Programming, Web and Design, Systems and Security">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a192f"/>
+      <stop offset="1" stop-color="#123a5c"/>
+    </linearGradient>
+    <style>
+      .label { font-family: 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }
+      .cat { font-size: 19px; font-weight: 700; fill: #ffffff; }
+      .item { font-size: 16px; }
+      .link { stroke: #38bdf8; stroke-opacity: .45; stroke-width: 2; fill: none; stroke-dasharray: 6 6; animation: flow 2.4s linear infinite; }
+      .node { animation: float 5s ease-in-out infinite; }
+      .node2 { animation: float 6s ease-in-out infinite reverse; }
+      .pulse { animation: pulse 3s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+      @keyframes flow { to { stroke-dashoffset: -48; } }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+      @keyframes pulse { 0%,100% { opacity: .35; transform: scale(1); } 50% { opacity: .9; transform: scale(1.35); } }
+    </style>
+  </defs>
+  <rect width="960" height="400" rx="18" fill="url(#bg)"/>
+  <rect y="393" width="960" height="7" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- links from center -->
+  <path class="link" d="M480 200 C 400 150, 300 110, 190 92"/>
+  <path class="link" d="M480 200 C 480 140, 480 105, 480 78"/>
+  <path class="link" d="M480 200 C 560 150, 660 110, 770 92"/>
+  <!-- links to items -->
+  <path class="link" d="M190 110 C 150 160, 120 200, 105 248"/>
+  <path class="link" d="M190 110 C 190 170, 190 205, 190 248"/>
+  <path class="link" d="M190 110 C 230 160, 260 200, 275 248"/>
+  <path class="link" d="M480 96 C 430 150, 405 200, 395 248"/>
+  <path class="link" d="M480 96 C 480 160, 480 205, 480 248"/>
+  <path class="link" d="M480 96 C 530 150, 555 200, 565 248"/>
+  <path class="link" d="M770 110 C 720 160, 695 200, 685 248"/>
+  <path class="link" d="M770 110 C 770 170, 770 205, 770 248"/>
+  <path class="link" d="M770 110 C 820 160, 845 200, 855 248"/>
+
+  <!-- center -->
+  <g class="node">
+    <circle cx="480" cy="200" r="46" fill="#0ea5e9" fill-opacity="0.18"/>
+    <circle class="pulse" cx="480" cy="200" r="46" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="480" cy="200" r="34" fill="#0284c7"/>
+    <text class="label cat" x="480" y="207" text-anchor="middle">Skills</text>
+  </g>
+
+  <!-- categories -->
+  <g class="node2">
+    <rect x="85" y="62" width="210" height="44" rx="22" fill="#164e63"/>
+    <text class="label cat" x="190" y="90" text-anchor="middle">💻 Programming</text>
+  </g>
+  <g class="node">
+    <rect x="375" y="46" width="210" height="44" rx="22" fill="#7f1d3a"/>
+    <text class="label cat" x="480" y="74" text-anchor="middle">🌐 Web &amp; Design</text>
+  </g>
+  <g class="node2">
+    <rect x="640" y="62" width="260" height="44" rx="22" fill="#14532d"/>
+    <text class="label cat" x="770" y="90" text-anchor="middle">🔐 Systems &amp; Security</text>
+  </g>
+
+  <!-- items -->
+  <g class="label item" text-anchor="middle">
+    <g class="node"><circle cx="105" cy="272" r="24" fill="#1e3a5f"/><text x="105" y="318">Python</text></g>
+    <g class="node2"><circle cx="190" cy="272" r="24" fill="#1e3a5f"/><text x="190" y="318">Java</text></g>
+    <g class="node"><circle cx="275" cy="272" r="24" fill="#1e3a5f"/><text x="275" y="318">C</text></g>
+    <g class="node2"><circle cx="395" cy="272" r="24" fill="#4a2545"/><text x="395" y="318">HTML5</text></g>
+    <g class="node"><circle cx="480" cy="272" r="24" fill="#4a2545"/><text x="480" y="318">CSS3</text></g>
+    <g class="node2"><circle cx="565" cy="272" r="24" fill="#4a2545"/><text x="565" y="318">Web Design</text></g>
+    <g class="node"><circle cx="685" cy="272" r="24" fill="#1c3a2a"/><text x="685" y="318">Linux</text></g>
+    <g class="node2"><circle cx="770" cy="272" r="24" fill="#1c3a2a"/><text x="770" y="318">Cybersecurity</text></g>
+    <g class="node"><circle cx="855" cy="272" r="24" fill="#1c3a2a"/><text x="855" y="318">Networking</text></g>
+  </g>
+  <g fill="#38bdf8">
+    <circle class="pulse" cx="105" cy="272" r="5"/><circle class="pulse" cx="190" cy="272" r="5"/>
+    <circle class="pulse" cx="275" cy="272" r="5"/><circle class="pulse" cx="395" cy="272" r="5"/>
+    <circle class="pulse" cx="480" cy="272" r="5"/><circle class="pulse" cx="565" cy="272" r="5"/>
+    <circle class="pulse" cx="685" cy="272" r="5"/><circle class="pulse" cx="770" cy="272" r="5"/>
+    <circle class="pulse" cx="855" cy="272" r="5"/>
+  </g>
+</svg>
