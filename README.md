@@ -1,5 +1,11 @@
 # Hi, I'm Soufiane 👋
 
+<div align="center">
+
+![Programming · Cybersecurity · Networking](assets/typing.svg)
+
+</div>
+
 ```yaml
 education: BSc in Applied Computer Science — 3rd year
 university: Faculty of Sciences, Errachidia
@@ -14,33 +20,17 @@ focus:
 
 ## 🛠️ Skills
 
-```mermaid
-mindmap
-  root((Skills))
-    Programming
-      Python
-      Java
-      C
-    Web & Design
-      HTML5
-      CSS3
-      Web Design
-    Systems & Security
-      Linux
-      Cybersecurity
-      Computer Networking
-    Tools
-      Git
-      GitHub
-      VS Code
-```
+<div align="center">
+
+![Animated skills map](assets/skills.svg)
+
+</div>
 
 | Area | Stack | What I do with it |
 |---|---|---|
 | 💻 Programming | Python · Java · C | Algorithms, problem solving, and building software from scratch |
 | 🌐 Web & Design | HTML5 · CSS3 · Web Design | Clean, responsive interfaces with attention to layout and detail |
 | 🔐 Systems & Security | Linux · Cybersecurity · Networking | Understanding how systems and networks work — and how to protect them |
-| 🧰 Tools | Git · GitHub · VS Code | Version control and a workflow that keeps projects organized |
 
 ### 💻 Programming
 
@@ -59,12 +49,6 @@ mindmap
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0A2540?style=for-the-badge&logo=shield&logoColor=white)
 ![Computer Networking](https://img.shields.io/badge/Computer%20Networking-005073?style=for-the-badge)
-
-### 🧰 Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
