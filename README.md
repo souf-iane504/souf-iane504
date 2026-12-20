@@ -58,7 +58,7 @@ mindmap
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0A2540?style=for-the-badge&logo=shield&logoColor=white)
-![Computer Networking](https://img.shields.io/badge/Computer%20Networking-005073?style=for-the-badge&logo=cisco&logoColor=white)
+![Computer Networking](https://img.shields.io/badge/Computer%20Networking-005073?style=for-the-badge)
 
 ### 🧰 Tools
 
